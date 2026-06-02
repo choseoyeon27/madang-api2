@@ -8,6 +8,7 @@ class Demo12345ApplicationTests {
 
 	@Test
 	void contextLoads() {
+
 	}
 
 }
